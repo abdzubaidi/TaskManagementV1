@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskManagement.API", "TaskManagement.API\TaskManagement.API.csproj", "{B5B50454-EDD1-43C4-98C9-1D67168986A7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskManagement.Test", "TaskManagement.Test\TaskManagement.Test.csproj", "{DBFE139F-0E6A-4AD3-A9C1-D7CB8E35A11D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B5B50454-EDD1-43C4-98C9-1D67168986A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5B50454-EDD1-43C4-98C9-1D67168986A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5B50454-EDD1-43C4-98C9-1D67168986A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5B50454-EDD1-43C4-98C9-1D67168986A7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DBFE139F-0E6A-4AD3-A9C1-D7CB8E35A11D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBFE139F-0E6A-4AD3-A9C1-D7CB8E35A11D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBFE139F-0E6A-4AD3-A9C1-D7CB8E35A11D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBFE139F-0E6A-4AD3-A9C1-D7CB8E35A11D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {97738305-2274-4CB2-8C2E-A908689C3C11}
+	EndGlobalSection
+EndGlobal

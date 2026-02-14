@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>TaskManagement.API</name>
+    </assembly>
+    <members>
+        <member name="M:TaskManagement.API.Controllers.TasksController.GetAll">
+            <summary>
+            DOCUMENT api action
+            </summary>
+            <returns></returns>
+        </member>
+    </members>
+</doc>
